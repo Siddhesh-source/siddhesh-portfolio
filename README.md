@@ -29,6 +29,10 @@ Open `index.html` in a browser. That is all.
 
 After editing anything in `build/`, run `python build/build.py` to write the pages again. It needs only Python 3.
 
+## Deploy
+
+Every push to `main` goes live on Vercel, and GitHub Actions checks the pages.
+
 ## Credits
 
 Technology icons come from [skill-icons](https://github.com/tandpfun/skill-icons) and [Simple Icons](https://simpleicons.org); see `icons/LICENSE`. The typeface is Hanken Grotesk, under the SIL Open Font License.
