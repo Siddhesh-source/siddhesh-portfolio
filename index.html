@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siddhesh Chaudhari | Full stack and AI engineer</title>
+<meta name="description" content="Full stack engineer building AI products and the high-performance systems that run them.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Siddhesh Chaudhari | Full stack and AI engineer">
+<meta property="og:description" content="Full stack engineer building AI products and the high-performance systems that run them.">
+<meta property="og:url" content="https://siddhesh-dev30.vercel.app/">
+<meta property="og:image" content="https://siddhesh-dev30.vercel.app/images/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://siddhesh-dev30.vercel.app/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%230c0d0f%22/%3E%3Ctext x=%2216%22 y=%2221.5%22 font-family=%22Arial%22 font-weight=%22700%22 font-size=%2215%22 fill=%22%23fff%22 text-anchor=%22middle%22%3ESC%3C/text%3E%3C/svg%3E">
+<meta name="color-scheme" content="dark light">
+<script>try{document.documentElement.dataset.theme=localStorage.theme||"dark"}catch(e){}</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <nav aria-label="Main"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="blog/index.html">Blog</a><a href="#contact">Contact</a></nav>
+  <div class="links"><a class="btn mailme" href="mailto:csiddhesh3011@gmail.com">Email me</a><button class="btn solid" type="button" data-resume>Résumé</button><button class="icon" id="theme" type="button" aria-label="Switch between dark and light"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg></button></div>
+</div></header>
+<main>
+<section class="hero wrap">
+  <div class="hero-text">
+    <h1>Siddhesh Chaudhari</h1>
+    <p class="role">Full stack engineer building AI products and the high-performance systems that run them.</p>
+    <p>I design, build and ship complete systems: the app people use, the servers behind it, the AI models and the GPU code that makes them fast.</p>
+    <p class="open">Open to full stack, AI, systems and infrastructure roles, and happy to explore others.</p>
+    <div class="links"><button class="btn solid" type="button" data-resume>View résumé</button><a class="btn" href="#projects">View projects</a></div>
+  </div>
+  <img src="images/hero.webp" width="735" height="414" alt="Illustration of a developer in headphones coding at two monitors beside a bright window" fetchpriority="high">
+</section>
+
+<section class="wrap" id="projects">
+  <div class="showcase">
+    <div class="head"><h2>Featured projects</h2><a class="btn" href="#all">More projects</a></div>
+    <div class="deck" id="deck">
+      <article class="slide card" id="p-0" aria-label="Assay">
+        <div class="media"><img src="images/assay-overview.webp" width="1440" height="900" alt="Assay overview with a failed check and the proposed Terraform fix" loading="lazy"></div>
+        <div class="info">
+          <div><h3>Assay</h3><p class="kind">AI agents, full stack</p></div>
+          <p>AI agents that get a company ready for its security audit (SOC 2). They check cloud, code and accounts, explain what fails, write the fix and answer questions from buyers.</p>
+          <dl class="stats"><div><dt>eval cases gate every AI change</dt><dd>255</dd></div><div><dt>specialised AI agents</dt><dd>6</dd></div><div><dt>automated checks</dt><dd>Hourly</dd></div></dl>
+          <div class="links"><button class="btn solid" type="button" data-open="assay">View details</button><a class="btn" href="media/assay-demo.mp4" target="_blank" rel="noopener">Watch demo</a><a class="btn" href="https://github.com/Siddhesh-source/assay" target="_blank" rel="noopener">GitHub</a></div>
+        </div>
+      </article>
+      <article class="slide card" id="p-1" aria-label="Tatkal">
+        <div class="media"><img src="images/tatkal-rush.webp" width="880" height="700" alt="Tatkal booking rush: zero berths sold twice, zero payments lost" loading="lazy"></div>
+        <div class="info">
+          <div><h3>Tatkal</h3><p class="kind">High-concurrency backend</p></div>
+          <p>A train booking engine for the busiest minute of the day. PostgreSQL constraints make a double booking impossible, even if the application code is wrong.</p>
+          <dl class="stats"><div><dt>simulated visitors, on one laptop</dt><dd>1M</dd></div><div><dt>double bookings or lost payments</dt><dd>0</dd></div><div><dt>or less for 99% of holds</dt><dd>47 ms</dd></div></dl>
+          <div class="links"><button class="btn solid" type="button" data-open="tatkal">View details</button><a class="btn" href="https://siddhesh-source.github.io/tatkal-booking-engine/" target="_blank" rel="noopener">Watch the rush</a><a class="btn" href="https://github.com/Siddhesh-source/tatkal-booking-engine" target="_blank" rel="noopener">GitHub</a></div>
+        </div>
+      </article>
+      <article class="slide card" id="p-2" aria-label="Whispr">
+        <div class="media"><div class="phones"><img src="images/whispr-home.webp" width="560" height="1214" alt="Whispr chat list" loading="lazy"><img src="images/whispr-chat.webp" width="560" height="1214" alt="A Whispr conversation" loading="lazy"><img src="images/whispr-call.webp" width="560" height="1214" alt="An incoming encrypted call" loading="lazy"></div></div>
+        <div class="info">
+          <div><h3>Whispr</h3><p class="kind">Mobile, security</p></div>
+          <p>A private Android messenger with no phone number and no email. Chats, groups, status and calls are end-to-end encrypted with libsignal, on a Go server anyone can host.</p>
+          <dl class="stats"><div><dt>encrypted messages and calls</dt><dd>E2E</dd></div><div><dt>people in a group</dt><dd>101</dd></div><div><dt>phone numbers collected</dt><dd>0</dd></div></dl>
+          <div class="links"><button class="btn solid" type="button" data-open="whispr">View details</button><a class="btn" href="https://github.com/Siddhesh-source/whispr/releases/latest" target="_blank" rel="noopener">Download</a><a class="btn" href="https://github.com/Siddhesh-source/whispr" target="_blank" rel="noopener">GitHub</a></div>
+        </div>
+      </article>
+      <article class="slide card" id="p-3" aria-label="NanoServe">
+        <div class="media"><figure class="chart"><figcaption>Tokens per second</figcaption><div class="bar"><span>Core engine</span><b>95.9</b><i style="width:48.2%"></i></div><div class="bar"><span>Retained model state</span><b>140.1</b><i style="width:70.5%"></i></div><div class="bar best"><span>Batched cache writes</span><b>198.8</b><i style="width:100.0%"></i></div><small>32 requests at once, TinyLlama 1.1B, Tesla T4</small></figure></div>
+        <div class="info">
+          <div><h3>NanoServe</h3><p class="kind">AI infrastructure</p></div>
+          <p>A from-scratch engine that lets many people use one language model at once on a small GPU. It works with any app built for the OpenAI API.</p>
+          <dl class="stats"><div><dt>faster than its first version</dt><dd>2x</dd></div><div><dt>smaller models with int8</dt><dd>44%</dd></div><div><dt>tests passed</dt><dd>258</dd></div></dl>
+          <div class="links"><button class="btn solid" type="button" data-open="nanoserve">View details</button><a class="btn" href="https://github.com/Siddhesh-source/nanoserve" target="_blank" rel="noopener">GitHub</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+  <div class="all" id="all">
+    <div class="head"><h2>More projects</h2><div class="filters" id="filters" role="group" aria-label="Filter projects by field"><button type="button" data-filter="all" aria-pressed="true">All <span>9</span></button><button type="button" data-filter="full" aria-pressed="false">Full stack <span>5</span></button><button type="button" data-filter="ai" aria-pressed="false">AI <span>5</span></button><button type="button" data-filter="systems" aria-pressed="false">Systems <span>4</span></button></div></div>
+    <p class="sr" role="status" id="shown"></p>
+    <ul class="cells" id="cells">
+      <li data-tags="systems" style="view-transition-name:c-bharatos"><a class="cell" href="https://github.com/Siddhesh-source/BharatOS" data-open="bharatos">
+        <div class="shot"><img src="images/bharatos-code.webp" width="1280" height="800" alt="The BharatOS desktop running its own code editor" loading="lazy"></div>
+        <div class="cap"><h3>BharatOS</h3><span class="btn">View details</span></div>
+        <p>An operating system built from scratch.</p></a></li>
+      <li data-tags="systems" style="view-transition-name:c-seki"><a class="cell" href="https://github.com/Siddhesh-source/seki" data-open="seki">
+        <div class="shot"><figure class="chart code"><figcaption>Ask Seki before serving a request</figcaption><pre>d, err := client.Decide(ctx, seki.Request{
+  Descriptors: map[string]string{
+    "user": "alice", "endpoint": "login",
+  },
+})
+if err == nil && !d.Allowed {
+  // 429, try again after d.RetryAfter
+}</pre></figure></div>
+        <div class="cap"><h3>Seki</h3><span class="btn">View details</span></div>
+        <p>One exact rate limit across servers and regions.</p></a></li>
+      <li data-tags="ai systems" style="view-transition-name:c-ccml"><a class="cell" href="https://github.com/Siddhesh-source/custom-cuda-kernel-library-for-ml-operators" data-open="ccml">
+        <div class="shot"><figure class="chart"><figcaption>Median speed against PyTorch eager</figcaption><div class="bar"><span>PyTorch eager</span><b>1x</b><i style="width:31.4%"></i></div><div class="bar"><span>ccml fused layernorm</span><b>1.92x</b><i style="width:60.4%"></i></div><div class="bar best"><span>ccml fused masked softmax</span><b>3.18x</b><i style="width:100.0%"></i></div><small>Measured on a Tesla T4</small></figure></div>
+        <div class="cap"><h3>ccml</h3><span class="btn">View details</span></div>
+        <p>CUDA kernels that speed up transformer maths.</p></a></li>
+      <li data-tags="full" style="view-transition-name:c-campussign"><a class="cell" href="https://github.com/Siddhesh-source/campussign" data-open="campussign">
+        <div class="shot"><img src="images/campussign.webp" width="1280" height="800" alt="CampusSign home screen" loading="lazy"></div>
+        <div class="cap"><h3>CampusSign</h3><span class="btn">View details</span></div>
+        <p>University approvals sealed on a blockchain.</p></a></li>
+      <li data-tags="full" style="view-transition-name:c-fee-tracker"><a class="cell" href="https://github.com/Siddhesh-source/coaching_institute" data-open="fee-tracker">
+        <div class="shot"><img src="images/fee-tracker.webp" width="1280" height="800" alt="Fee Tracker dues dashboard with totals by centre and batch" loading="lazy"></div>
+        <div class="cap"><h3>Fee Tracker</h3><span class="btn">View details</span></div>
+        <p>A fee portal for a coaching institute.</p></a></li>
+      <li data-tags="full ai" style="view-transition-name:c-quatarly"><a class="cell" href="https://github.com/Siddhesh-source/Smart-Exam-Proctor" data-open="quatarly">
+        <div class="shot"><figure class="chart"><figcaption>How a written answer is graded</figcaption><div class="bar"><span>Structure</span><b>15%</b><i style="width:25.0%"></i></div><div class="bar"><span>Keywords</span><b>25%</b><i style="width:41.7%"></i></div><div class="bar best"><span>Meaning</span><b>60%</b><i style="width:100.0%"></i></div><small>Share of the final score</small></figure></div>
+        <div class="cap"><h3>Quatarly</h3><span class="btn">View details</span></div>
+        <p>Online exams with live AI proctoring and grading.</p></a></li>
+      <li data-tags="full ai" style="view-transition-name:c-pre-delinquency"><a class="cell" href="https://github.com/Siddhesh-source/Pre-Delinquency-Engine" data-open="pre-delinquency">
+        <div class="shot"><figure class="chart flow"><figcaption>From transactions to action</figcaption><ol><li>Bank transactions</li><li>104 behaviour signals</li><li>Risk score with reasons</li><li>Recommended next action</li></ol></figure></div>
+        <div class="cap"><h3>Pre-Delinquency Engine</h3><span class="btn">View details</span></div>
+        <p>Predicts loan defaults 30 days early.</p></a></li>
+      <li data-tags="full ai" style="view-transition-name:c-trading-engine"><a class="cell" href="https://github.com/Siddhesh-source/Algorithmic-Trading-Engine" data-open="trading-engine">
+        <div class="shot"><figure class="chart code"><figcaption>How a signal is decided</figcaption><pre>score = 0.50 * technical
+      + 0.30 * sentiment
+      + 0.20 * market regime
+
++60 or more    BUY
+-60 or less    SELL
+in between     HOLD</pre></figure></div>
+        <div class="cap"><h3>Trading Engine</h3><span class="btn">View details</span></div>
+        <p>Real-time stock signals that explain themselves.</p></a></li>
+      <li data-tags="ai systems" style="view-transition-name:c-covert-channel"><a class="cell" href="https://github.com/Siddhesh-source/Detecting_Tcp_Attack" data-open="covert-channel">
+        <div class="shot"><figure class="chart code"><figcaption>What makes a connection suspicious</figcaption><pre>very even timing          +30
+long but quiet            +25
+mostly one way            +25
+unusually small packets   +20
+sent in bursts            +15
+many retransmissions      +10
+
+50 points or more raises an alert</pre></figure></div>
+        <div class="cap"><h3>Covert Channel Detection</h3><span class="btn">View details</span></div>
+        <p>Finds data hidden in encrypted traffic.</p></a></li>
+    </ul>
+    <div class="rest"><button class="btn" type="button" id="more" hidden></button><a href="https://github.com/Siddhesh-source?tab=repositories" target="_blank" rel="noopener">All repositories on GitHub</a></div>
+  </div>
+</section>
+
+<section class="wrap" id="experience">
+  <div class="head"><h2>Experience</h2></div>
+  <ul class="jobs"><li><div><h3>InnovateMore</h3><p>Software Engineering Intern</p></div><p>Sped up core workflows in the Rink9 web and mobile apps, cutting task time by <b>30%</b>. Stricter data validation and over 40 test cases reduced production bugs by <b>25%</b>.</p><p class="when">June 2026 to present</p></li><li><div><h3>ADP and Co</h3><p>Software Engineering Intern</p></div><p>Automated income tax filing from start to finish, taking each return from about <b>20 minutes to under 2</b>. Defined over 15 REST API endpoints, cutting integration rework by <b>40%</b>.</p><p class="when">January 2026 to present</p></li><li><div><h3>CodeChef VIT Pune</h3><p>Founder and Technical Lead</p></div><p>Founded and lead the institute's competitive programming chapter. Solved <b>500+</b> problems, and reached the <b>top 10</b> of 300+ at the TechSprint Hackathon.</p><p class="when"></p></li></ul>
+  <div class="pair">
+    <div class="card slim"><div><h3>Résumé</h3><p>My work, projects and skills on one page.</p></div><button class="btn solid" type="button" data-resume>View résumé</button></div>
+    <div class="card slim"><div><h3>Blog</h3><p>The hard parts of my projects, explained.</p></div><a class="btn" href="blog/index.html">Visit blog</a></div>
+  </div>
+</section>
+
+<section class="wrap" id="stack">
+  <div class="head"><h2>What I work with most</h2></div>
+  <div class="stack"><div class="stackrow"><div><h3>Full stack</h3><p>Assay, CampusSign, Rink9</p></div><ul><li><img src="icons/typescript.svg" width="36" height="36" alt="" loading="lazy">TypeScript</li><li><img src="icons/java.svg" width="36" height="36" alt="" loading="lazy">Java</li><li><img src="icons/react.svg" width="36" height="36" alt="" loading="lazy">React</li><li><img src="icons/nextjs.svg" width="36" height="36" alt="" loading="lazy">Next.js</li><li><img src="icons/nodejs.svg" width="36" height="36" alt="" loading="lazy">Node.js</li><li><img src="icons/spring.svg" width="36" height="36" alt="" loading="lazy">Spring Boot</li></ul></div><div class="stackrow"><div><h3>AI</h3><p>Assay, NanoServe, Quatarly</p></div><ul><li><img src="icons/python.svg" width="36" height="36" alt="" loading="lazy">Python</li><li><img src="icons/pytorch.svg" width="36" height="36" alt="" loading="lazy">PyTorch</li><li><img src="icons/langgraph.svg" width="36" height="36" alt="" loading="lazy">LangGraph</li><li><img src="icons/langchain.svg" width="36" height="36" alt="" loading="lazy">LangChain</li><li><img src="icons/huggingface.svg" width="36" height="36" alt="" loading="lazy">Hugging Face</li><li><img src="icons/fastapi.svg" width="36" height="36" alt="" loading="lazy">FastAPI</li></ul></div><div class="stackrow"><div><h3>Systems and data</h3><p>Tatkal, Seki, ccml</p></div><ul><li><img src="icons/go.svg" width="36" height="36" alt="" loading="lazy">Go</li><li><img src="icons/cpp.svg" width="36" height="36" alt="" loading="lazy">C++</li><li><img src="icons/cuda.svg" width="36" height="36" alt="" loading="lazy">CUDA</li><li><img src="icons/postgresql.svg" width="36" height="36" alt="" loading="lazy">PostgreSQL</li><li><img src="icons/redis.svg" width="36" height="36" alt="" loading="lazy">Redis</li><li><img src="icons/kafka.svg" width="36" height="36" alt="" loading="lazy">Kafka</li></ul></div><div class="stackrow"><div><h3>Infrastructure</h3><p>Seki, Assay, CampusSign</p></div><ul><li><img src="icons/aws.svg" width="36" height="36" alt="" loading="lazy">AWS</li><li><img src="icons/docker.svg" width="36" height="36" alt="" loading="lazy">Docker</li><li><img src="icons/kubernetes.svg" width="36" height="36" alt="" loading="lazy">Kubernetes</li><li><img src="icons/terraform.svg" width="36" height="36" alt="" loading="lazy">Terraform</li><li><img src="icons/actions.svg" width="36" height="36" alt="" loading="lazy">GitHub Actions</li><li><img src="icons/prometheus.svg" width="36" height="36" alt="" loading="lazy">Prometheus</li></ul></div></div>
+</section>
+
+<section class="wrap" id="contact">
+  <div class="contact">
+    <div><h2>Get in touch</h2>
+      <p>Open to full stack, AI, systems and infrastructure roles, and to a good conversation about anything else. Based in Pune, India.</p></div>
+    <div><div class="mail"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18v12H3z"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:csiddhesh3011@gmail.com">csiddhesh3011@gmail.com</a><button class="btn" type="button" id="copy">Copy</button></div>
+      <p class="sr" role="status" id="said"></p>
+      <ul class="links"><li><a class="btn" href="https://github.com/Siddhesh-source" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 3 12l5 6M16 6l5 6-5 6"/></svg>GitHub</a></li><li><a class="btn" href="https://www.linkedin.com/in/siddhesh-chaudhari3011" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v11M4 4v.5M9 20V9m0 5a4 4 0 0 1 8 0v6"/></svg>LinkedIn</a></li><li><a class="btn" href="https://x.com/csiddhesh3011" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg>X</a></li></ul></div>
+  </div>
+</section>
+</main>
+<footer class="wrap">Siddhesh Chaudhari, 2026</footer>
+<dialog class="panel" id="panel" aria-labelledby="panel-title">
+  <div class="bar-top"><span id="place"></span><button class="icon" type="button" id="prev" aria-label="Previous project"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button><button class="icon" type="button" id="next" aria-label="Next project"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button><button class="icon" type="button" id="close" aria-label="Close"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div>
+  <div id="panel-body"></div>
+</dialog>
+<dialog class="viewer" id="resume" aria-labelledby="resume-title">
+  <div class="bar-top"><h2 id="resume-title">Résumé</h2><a class="btn" href="resume.pdf" target="_blank" rel="noopener">Open PDF</a><a class="btn" href="resume.pdf" download="Siddhesh-Chaudhari-Resume.pdf">Download</a><button class="icon" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div>
+  <iframe title="Resume of Siddhesh Chaudhari" data-src="resume.pdf"></iframe>
+</dialog>
+<template id="d-assay">
+  <div class="shot"><video controls muted playsinline preload="none" poster="images/assay-overview.webp" aria-label="An 89 second demo of Assay, without sound"><source src="media/assay-demo.mp4" type="video/mp4"></video></div>
+  <div class="body"><div><h2 id="panel-title" tabindex="-1">Assay</h2><p class="kind">AI agents, full stack</p></div>
+    <div class="links"><a class="btn solid" href="https://github.com/Siddhesh-source/assay" target="_blank" rel="noopener">View on GitHub</a></div>
+    <dl class="stats"><div><dt>eval cases gate every AI change</dt><dd>255</dd></div><div><dt>specialised AI agents</dt><dd>6</dd></div><div><dt>automated checks</dt><dd>Hourly</dd></div></dl>
+    <div><h3>The problem</h3><p>Companies prepare for a security audit by hand, across cloud settings, code and accounts, and often learn about a gap only when the auditor does.</p></div>
+    <div><h3>How it works</h3><ul class="points"><li>Plain, repeatable code decides whether a check passes. AI only explains, drafts and suggests.</li><li>Six agents write, judge and repair, and every fact must quote its evidence word for word.</li><li>A person approves each fix, which then opens as a pull request with the Terraform change.</li></ul></div>
+    <div><h3>The hardest problem</h3><p>One large prompt could not write a trustworthy policy: both test cases failed, and each repair broke something new. I split the job into small steps. One agent drafts, code checks every quote, a second agent judges, and a third repairs only the failing sentences. The next run drafted 10 policies out of 10.</p></div><div><h3>What I'd change next</h3><p>I'd write the attack tests before the first prompt. My set of 25 planted instructions fooled the agents four times on its first run, and each fix made the product safer. Starting there would have brought that forward.</p></div>
+    <div><h3>Built with</h3><ul class="tech"><li><img src="icons/typescript.svg" width="20" height="20" alt="">TypeScript</li><li><img src="icons/nextjs.svg" width="20" height="20" alt="">Next.js</li><li><img src="icons/postgresql.svg" width="20" height="20" alt="">PostgreSQL</li><li><img src="icons/terraform.svg" width="20" height="20" alt="">Terraform</li></ul></div><p class="measured">How it was measured: Recorded runs with gpt-oss-120b in December 2026, using made-up companies.</p></div>
+</template>
+<template id="d-tatkal">
+  <div class="shot"><img src="images/tatkal-rush.webp" width="880" height="700" alt="Tatkal booking rush: zero berths sold twice, zero payments lost"></div>
+  <div class="body"><div><h2 id="panel-title" tabindex="-1">Tatkal</h2><p class="kind">High-concurrency backend</p></div>
+    <div class="links"><a class="btn solid" href="https://siddhesh-source.github.io/tatkal-booking-engine/" target="_blank" rel="noopener">Watch the rush</a><a class="btn" href="https://github.com/Siddhesh-source/tatkal-booking-engine" target="_blank" rel="noopener">View on GitHub</a></div>
+    <dl class="stats"><div><dt>simulated visitors, on one laptop</dt><dd>1M</dd></div><div><dt>double bookings or lost payments</dt><dd>0</dd></div><div><dt>or less for 99% of holds</dt><dd>47 ms</dd></div></dl>
+    <div><h3>The problem</h3><p>One berth can carry two passengers if the first leaves before the second boards. Every booking has to be checked leg by leg while a crowd arrives in the same second.</p></div>
+    <div><h3>How it works</h3><ul class="points"><li>PostgreSQL refuses overlapping berths with an exclusion constraint, so the rule holds even if the Go code fails.</li><li>One function settles every payment, so late, repeated or missing messages all end the same way.</li><li>A verifiable draw gives out queue places, so waiting costs the server almost nothing.</li></ul></div>
+    <div><h3>The hardest problem</h3><p>Payments and berths live in different systems, so a payment can arrive late, twice or after the berth is gone. I sent every message through one function that decides each payment exactly once. Whatever the order, it ends as a ticket, a waitlist place or a refund.</p></div><div><h3>What I'd change next</h3><p>I'd make the queue fairer still. The draw treats every address equally, but bots with many addresses still win about twice their share. Linking places to verified passengers is the next step.</p></div>
+    <div><h3>Built with</h3><ul class="tech"><li><img src="icons/go.svg" width="20" height="20" alt="">Go</li><li><img src="icons/postgresql.svg" width="20" height="20" alt="">PostgreSQL</li><li><img src="icons/redis.svg" width="20" height="20" alt="">Redis</li></ul></div><p class="measured">How it was measured: A load test against one train with 72 berths, on a single laptop.</p></div>
+</template>
+<template id="d-whispr">
+  <div class="shot"><div class="phones"><img src="images/whispr-home.webp" width="560" height="1214" alt="Whispr chat list"><img src="images/whispr-chat.webp" width="560" height="1214" alt="A Whispr conversation"><img src="images/whispr-call.webp" width="560" height="1214" alt="An incoming encrypted call"></div></div>
+  <div class="body"><div><h2 id="panel-title" tabindex="-1">Whispr</h2><p class="kind">Mobile, security</p></div>
+    <div class="links"><a class="btn solid" href="https://github.com/Siddhesh-source/whispr/releases/latest" target="_blank" rel="noopener">Download</a><a class="btn" href="https://github.com/Siddhesh-source/whispr" target="_blank" rel="noopener">View on GitHub</a></div>
+    <dl class="stats"><div><dt>encrypted messages and calls</dt><dd>E2E</dd></div><div><dt>people in a group</dt><dd>101</dd></div><div><dt>phone numbers collected</dt><dd>0</dd></div></dl>
+    <div><h3>The problem</h3><p>On most messengers, anyone who has your phone number can find you, message you and add you to groups.</p></div>
+    <div><h3>How it works</h3><ul class="points"><li>Your phone creates a key pair, and that is the whole account. People reach you by QR code, link or username.</li><li>Messages are encrypted on the phone with libsignal, with fresh keys for every message.</li><li>The Go server relays sealed messages and deletes them on delivery. Anyone can run their own.</li></ul></div>
+    <div><h3>The hardest problem</h3><p>The server never knows a group exists, so phones must agree on who runs it by themselves. If two admins left at the same moment, a group could end up with none. Now every phone picks the same successor on its own, and a test recreates that exact moment.</p></div><div><h3>What I'd change next</h3><p>I'd explore MLS, the newer standard for group encryption. It changes keys with far less traffic in large groups and recovers better if a key is ever stolen.</p></div>
+    <div><h3>Built with</h3><ul class="tech"><li><img src="icons/kotlin.svg" width="20" height="20" alt="">Kotlin</li><li><img src="icons/go.svg" width="20" height="20" alt="">Go</li><li><img src="icons/postgresql.svg" width="20" height="20" alt="">PostgreSQL</li><li><img src="icons/docker.svg" width="20" height="20" alt="">Docker</li></ul></div><p class="measured">How it was measured: Group size is the app's limit. The project is in public beta.</p></div>
+</template>
+<template id="d-nanoserve">
+  <div class="shot"><figure class="chart"><figcaption>Tokens per second</figcaption><div class="bar"><span>Core engine</span><b>95.9</b><i style="width:48.2%"></i></div><div class="bar"><span>Retained model state</span><b>140.1</b><i style="width:70.5%"></i></div><div class="bar best"><span>Batched cache writes</span><b>198.8</b><i style="width:100.0%"></i></div><small>32 requests at once, TinyLlama 1.1B, Tesla T4</small></figure></div>
+  <div class="body"><div><h2 id="panel-title" tabindex="-1">NanoServe</h2><p class="kind">AI infrastructure</p></div>
+    <div class="links"><a class="btn solid" href="https://github.com/Siddhesh-source/nanoserve" target="_blank" rel="noopener">View on GitHub</a></div>
+    <dl class="stats"><div><dt>faster than its first version</dt><dd>2x</dd></div><div><dt>smaller models with int8</dt><dd>44%</dd></div><div><dt>tests passed</dt><dd>258</dd></div></dl>
+    <div><h3>The problem</h3><p>Loading a language model is easy. Serving it to 32 people at once is hard: memory runs out, long prompts block short ones and the GPU sits idle between requests.</p></div>
+    <div><h3>How it works</h3><ul class="points"><li>Continuous batching refills the batch at every step, so the GPU stays busy, and speculative decoding guesses ahead.</li><li>A paged KV cache hands out memory in small blocks and reuses shared prompt openings.</li><li>Profiling found the slowest part, and batching the cache writes made that step 23 times faster.</li></ul></div>
+    <div><h3>The hardest problem</h3><p>The GPU kept waiting on memory. Profiling showed the cache being written one small piece at a time, so I batched those writes. That step fell from 814 ms to 35 ms and lifted the whole engine.</p></div><div><h3>What I'd change next</h3><p>I'd test every idea on the target GPU from the first day. One cache design was about 1.5 times faster on a CPU but level on the GPU, so I kept the simpler version. Measuring there first gets to the answer sooner.</p></div>
+    <div><h3>Built with</h3><ul class="tech"><li><img src="icons/python.svg" width="20" height="20" alt="">Python</li><li><img src="icons/pytorch.svg" width="20" height="20" alt="">PyTorch</li><li><img src="icons/cuda.svg" width="20" height="20" alt="">CUDA</li><li><img src="icons/fastapi.svg" width="20" height="20" alt="">FastAPI</li></ul></div><p class="measured">How it was measured: TinyLlama 1.1B with 32 requests at once on a Tesla T4. Model size was measured on an RTX 3050 laptop GPU.</p></div>
+</template>
+<template id="d-bharatos">
+  <div class="shot"><img src="images/bharatos-code.webp" width="1280" height="800" alt="The BharatOS desktop running its own code editor"></div>
+  <div class="body"><div><h2 id="panel-title" tabindex="-1">BharatOS</h2><p class="kind">Operating systems</p></div>
+    <div class="links"><a class="btn solid" href="https://github.com/Siddhesh-source/BharatOS" target="_blank" rel="noopener">View on GitHub</a></div>
+    <dl class="stats"><div><dt>lines of kernel code</dt><dd>22,000</dd></div><div><dt>self-checks on every boot</dt><dd>707</dd></div><div><dt>CPU cores supported</dt><dd>16</dd></div></dl>
+    <div><h3>The problem</h3><p>Most operating system projects stop at a boot message. The goal here was a complete system you can log in to and use, with every layer written by hand.</p></div>
+    <div><h3>How it works</h3><ul class="points"><li>A multi-core scheduler with work stealing, on top of its own memory manager with demand paging and copy-on-write.</li><li>A TCP/IP stack written from scratch, from the network driver up to web pages.</li><li>A desktop with nine apps, including a code editor, a browser and a terminal.</li></ul></div>
+    
+    <div><h3>Built with</h3><ul class="tech"><li><img src="icons/c.svg" width="20" height="20" alt="">C</li><li><img src="icons/assembly.svg" width="20" height="20" alt="">Assembly</li><li><img src="icons/rust.svg" width="20" height="20" alt="">Rust</li></ul></div></div>
+</template>
+<template id="d-seki">
+  <div class="shot"><figure class="chart code"><figcaption>Ask Seki before serving a request</figcaption><pre>d, err := client.Decide(ctx, seki.Request{
+  Descriptors: map[string]string{
+    "user": "alice", "endpoint": "login",
+  },
+})
+if err == nil && !d.Allowed {
+  // 429, try again after d.RetryAfter
+}</pre></figure></div>
+  <div class="body"><div><h2 id="panel-title" tabindex="-1">Seki</h2><p class="kind">Distributed systems</p></div>
+    <div class="links"><a class="btn solid" href="https://github.com/Siddhesh-source/seki" target="_blank" rel="noopener">View on GitHub</a></div>
+    <dl class="stats"><div><dt>decisions, none over the limit</dt><dd>11,000/s</dd></div><div><dt>fewer backend calls on hot keys</dt><dd>99.8%</dd></div><div><dt>language SDKs</dt><dd>4</dd></div></dl>
+    <div><h3>The problem</h3><p>When an API runs on many servers, each one counts requests alone and the real limit slips. Seki gives them all one shared answer.</p></div>
+    <div><h3>How it works</h3><ul class="points"><li>Several limits are decided in a single atomic step on Redis, or strictly on PostgreSQL.</li><li>Quota leases let servers answer for the busiest keys locally.</li><li>Adaptive limits follow the health of the service behind them, and got 36% more useful work out of it than the best fixed limit.</li></ul></div>
+    
+    <div><h3>Built with</h3><ul class="tech"><li><img src="icons/go.svg" width="20" height="20" alt="">Go</li><li><img src="icons/redis.svg" width="20" height="20" alt="">Redis</li><li><img src="icons/postgresql.svg" width="20" height="20" alt="">PostgreSQL</li><li><img src="icons/kubernetes.svg" width="20" height="20" alt="">Kubernetes</li></ul></div><p class="measured">How it was measured: Measured on a single laptop. Each figure is the median of at least three runs.</p></div>
+</template>
+<template id="d-ccml">
+  <div class="shot"><figure class="chart"><figcaption>Median speed against PyTorch eager</figcaption><div class="bar"><span>PyTorch eager</span><b>1x</b><i style="width:31.4%"></i></div><div class="bar"><span>ccml fused layernorm</span><b>1.92x</b><i style="width:60.4%"></i></div><div class="bar best"><span>ccml fused masked softmax</span><b>3.18x</b><i style="width:100.0%"></i></div><small>Measured on a Tesla T4</small></figure></div>
+  <div class="body"><div><h2 id="panel-title" tabindex="-1">ccml</h2><p class="kind">GPU performance</p></div>
+    <div class="links"><a class="btn solid" href="https://github.com/Siddhesh-source/custom-cuda-kernel-library-for-ml-operators" target="_blank" rel="noopener">View on GitHub</a></div>
+    <dl class="stats"><div><dt>median softmax speedup</dt><dd>3.18x</dd></div><div><dt>kernel algorithms</dt><dd>22</dd></div><div><dt>precisions: FP32, FP16, BF16</dt><dd>3</dd></div></dl>
+    <div><h3>The problem</h3><p>Three operations take up most of the work in a transformer: matrix multiplication, layernorm and softmax. Faster kernels make the whole model faster.</p></div>
+    <div><h3>How it works</h3><ul class="points"><li>Each kernel climbs step by step from a naive loop down to the Tensor Cores.</li><li>Fused kernels do several operations in one pass over memory.</li><li>Every timed result first passes a correctness check, and the library drops into Hugging Face GPT-2.</li></ul></div>
+    
+    <div><h3>Built with</h3><ul class="tech"><li><img src="icons/cpp.svg" width="20" height="20" alt="">C++</li><li><img src="icons/cuda.svg" width="20" height="20" alt="">CUDA</li><li><img src="icons/pytorch.svg" width="20" height="20" alt="">PyTorch</li></ul></div><p class="measured">How it was measured: Tesla T4 against PyTorch eager. Every timed result passed a correctness check first.</p></div>
+</template>
+<template id="d-campussign">
+  <div class="shot"><img src="images/campussign.webp" width="1280" height="800" alt="CampusSign home screen"></div>
+  <div class="body"><div><h2 id="panel-title" tabindex="-1">CampusSign</h2><p class="kind">Full stack, blockchain</p></div>
+    <div class="links"><a class="btn solid" href="https://campussign.duckdns.org" target="_blank" rel="noopener">Open live app</a><a class="btn" href="https://github.com/Siddhesh-source/campussign" target="_blank" rel="noopener">View on GitHub</a></div>
+    <dl class="stats"><div><dt>signing in one step</dt><dd>PIN</dd></div><div><dt>seal on every document</dt><dd>SHA-256</dd></div><div><dt>checks at the gate</dt><dd>Offline</dd></div></dl>
+    <div><h3>The problem</h3><p>Campus approvals mean queues, paper forms and signatures that are easy to forge.</p></div>
+    <div><h3>How it works</h3><ul class="points"><li>Each request goes to the right approvers by role, and they sign with a PIN.</li><li>The hash of the final PDF is written to a blockchain, so any later change shows up as tampered.</li><li>Security guards can check a signed QR pass on a phone with no internet.</li></ul></div>
+    
+    <div><h3>Built with</h3><ul class="tech"><li><img src="icons/typescript.svg" width="20" height="20" alt="">TypeScript</li><li><img src="icons/react.svg" width="20" height="20" alt="">React</li><li><img src="icons/solidity.svg" width="20" height="20" alt="">Solidity</li></ul></div></div>
+</template>
+<template id="d-fee-tracker">
+  <div class="shot"><img src="images/fee-tracker.webp" width="1280" height="800" alt="Fee Tracker dues dashboard with totals by centre and batch"></div>
+  <div class="body"><div><h2 id="panel-title" tabindex="-1">Fee Tracker</h2><p class="kind">Full stack</p></div>
+    <div class="links"><a class="btn solid" href="https://github.com/Siddhesh-source/coaching_institute" target="_blank" rel="noopener">View on GitHub</a></div>
+    <dl class="stats"><div><dt>students in the design brief</dt><dd>2,600</dd></div><div><dt>centres in one dashboard</dt><dd>4</dd></div><div><dt>languages, Hindi and English</dt><dd>2</dd></div></dl>
+    <div><h3>The problem</h3><p>Parents need to know what they owe, and accounts staff need one view of dues across every centre.</p></div>
+    <div><h3>How it works</h3><ul class="points"><li>Parents sign in with a code and see the amount, due date and pay button, in Hindi or English.</li><li>Reminders check the balance at the moment of sending and stop once an instalment is paid.</li><li>An audit log refuses every edit and delete, enforced by the database itself.</li></ul></div>
+    
+    <div><h3>Built with</h3><ul class="tech"><li><img src="icons/typescript.svg" width="20" height="20" alt="">TypeScript</li><li><img src="icons/nextjs.svg" width="20" height="20" alt="">Next.js</li><li><img src="icons/postgresql.svg" width="20" height="20" alt="">PostgreSQL</li></ul></div></div>
+</template>
+<template id="d-quatarly">
+  <div class="shot"><figure class="chart"><figcaption>How a written answer is graded</figcaption><div class="bar"><span>Structure</span><b>15%</b><i style="width:25.0%"></i></div><div class="bar"><span>Keywords</span><b>25%</b><i style="width:41.7%"></i></div><div class="bar best"><span>Meaning</span><b>60%</b><i style="width:100.0%"></i></div><small>Share of the final score</small></figure></div>
+  <div class="body"><div><h2 id="panel-title" tabindex="-1">Quatarly</h2><p class="kind">AI, full stack</p></div>
+    <div class="links"><a class="btn solid" href="https://github.com/Siddhesh-source/Smart-Exam-Proctor" target="_blank" rel="noopener">View on GitHub</a></div>
+    <dl class="stats"><div><dt>or less to check a frame</dt><dd>60 ms</dd></div><div><dt>question types, including code</dt><dd>3</dd></div><div><dt>monitoring for professors</dt><dd>Live</dd></div></dl>
+    <div><h3>The problem</h3><p>Online exams are hard to supervise, and written answers take a long time to grade.</p></div>
+    <div><h3>How it works</h3><ul class="points"><li>Face verification confirms the student, and YOLO spots phones, books and extra people.</li><li>Professors watch a live feed of violations and an integrity score.</li><li>Written answers are graded by meaning, keywords and structure.</li></ul></div>
+    
+    <div><h3>Built with</h3><ul class="tech"><li><img src="icons/fastapi.svg" width="20" height="20" alt="">FastAPI</li><li><img src="icons/postgresql.svg" width="20" height="20" alt="">PostgreSQL</li><li><img src="icons/yolo.svg" width="20" height="20" alt="">YOLO</li></ul></div></div>
+</template>
+<template id="d-pre-delinquency">
+  <div class="shot"><figure class="chart flow"><figcaption>From transactions to action</figcaption><ol><li>Bank transactions</li><li>104 behaviour signals</li><li>Risk score with reasons</li><li>Recommended next action</li></ol></figure></div>
+  <div class="body"><div><h2 id="panel-title" tabindex="-1">Pre-Delinquency Engine</h2><p class="kind">Machine learning, team of two</p></div>
+    <div class="links"><a class="btn solid" href="https://github.com/Siddhesh-source/Pre-Delinquency-Engine" target="_blank" rel="noopener">View on GitHub</a></div>
+    <dl class="stats"><div><dt>of early warning</dt><dd>30 days</dd></div><div><dt>recall on simulated customers</dt><dd>85%</dd></div><div><dt>behaviour signals</dt><dd>104</dd></div></dl>
+    <div><h3>The problem</h3><p>Banks usually react after a payment is missed. By then the money is harder to recover.</p></div>
+    <div><h3>How it works</h3><ul class="points"><li>Transactions become 104 behaviour signals, such as failed auto-debits and late utility payments.</li><li>An ensemble model scores each customer and shows the reasons.</li><li>A dashboard tells risk officers who to contact and what to do next.</li></ul></div>
+    
+    <div><h3>Built with</h3><ul class="tech"><li><img src="icons/python.svg" width="20" height="20" alt="">Python</li><li><img src="icons/kafka.svg" width="20" height="20" alt="">Kafka</li><li><img src="icons/fastapi.svg" width="20" height="20" alt="">FastAPI</li></ul></div><p class="measured">How it was measured: 30,000 synthetic customers.</p></div>
+</template>
+<template id="d-trading-engine">
+  <div class="shot"><figure class="chart code"><figcaption>How a signal is decided</figcaption><pre>score = 0.50 * technical
+      + 0.30 * sentiment
+      + 0.20 * market regime
+
++60 or more    BUY
+-60 or less    SELL
+in between     HOLD</pre></figure></div>
+  <div class="body"><div><h2 id="panel-title" tabindex="-1">Trading Engine</h2><p class="kind">Real-time data, FinTech</p></div>
+    <div class="links"><a class="btn solid" href="https://github.com/Siddhesh-source/Algorithmic-Trading-Engine" target="_blank" rel="noopener">View on GitHub</a></div>
+    <dl class="stats"><div><dt>independent signal sources</dt><dd>3</dd></div><div><dt>between updates</dt><dd>60 s</dd></div><div><dt>push to the dashboard</dt><dd>Live</dd></div></dl>
+    <div><h3>The problem</h3><p>Most trading systems give a signal without saying why.</p></div>
+    <div><h3>How it works</h3><ul class="points"><li>Technical, news and market signals are calculated separately and combined into one score.</li><li>Redis streams each update to the dashboard live.</li><li>Every signal comes with its breakdown and a plain explanation.</li></ul></div>
+    
+    <div><h3>Built with</h3><ul class="tech"><li><img src="icons/fastapi.svg" width="20" height="20" alt="">FastAPI</li><li><img src="icons/react.svg" width="20" height="20" alt="">React</li><li><img src="icons/redis.svg" width="20" height="20" alt="">Redis</li></ul></div></div>
+</template>
+<template id="d-covert-channel">
+  <div class="shot"><figure class="chart code"><figcaption>What makes a connection suspicious</figcaption><pre>very even timing          +30
+long but quiet            +25
+mostly one way            +25
+unusually small packets   +20
+sent in bursts            +15
+many retransmissions      +10
+
+50 points or more raises an alert</pre></figure></div>
+  <div class="body"><div><h2 id="panel-title" tabindex="-1">Covert Channel Detection</h2><p class="kind">Network security, machine learning</p></div>
+    <div class="links"><a class="btn solid" href="https://github.com/Siddhesh-source/Detecting_Tcp_Attack" target="_blank" rel="noopener">View on GitHub</a></div>
+    <dl class="stats"><div><dt>faster statistics in C++</dt><dd>4x</dd></div><div><dt>protocols: TCP, UDP, ICMP, DNS</dt><dd>4</dd></div><div><dt>message contents read</dt><dd>0</dd></div></dl>
+    <div><h3>The problem</h3><p>Encryption hides what is inside network traffic, so tools that read the contents cannot spot data being smuggled out.</p></div>
+    <div><h3>How it works</h3><ul class="points"><li>It studies only timing, size and packet headers, and never reads the contents.</li><li>Rules and machine learning score each connection side by side.</li><li>Each alert shows which features raised it.</li></ul></div>
+    
+    <div><h3>Built with</h3><ul class="tech"><li><img src="icons/python.svg" width="20" height="20" alt="">Python</li><li><img src="icons/cpp.svg" width="20" height="20" alt="">C++</li><li><img src="icons/react.svg" width="20" height="20" alt="">React</li></ul></div></div>
+</template>
+<script src="script.js"></script>
+</body>
+</html>
